@@ -92,7 +92,7 @@ var LevelListComp = {
                 if(searchbar.value && !levelName.includes(searchbar.value)) {continue;}
                 function doHeading() {
                     output.push(m("h1", {id: levelName}, levelName));    
-                    output.push(m("div", [m("button", {class: "collapsible", onclick: CollapsibleClicked}, m("span", "Show/hide level sideview... (experimental)")), m("div", {class: "sideviewImage"}, m("img", {class: "firstVariant", src: `wkpictures/${level.levelSideviews[0]}.png`, loading: "lazy", onclick: SideviewButtonClicked}))]));
+//                    output.push(m("div", [m("button", {class: "collapsible", onclick: CollapsibleClicked}, m("span", "Show/hide level sideview... (experimental)")), m("div", {class: "sideviewImage"}, m("img", {class: "firstVariant", src: `wkpictures/${level.levelSideviews[0]}.png`, loading: "lazy", onclick: SideviewButtonClicked}))]));
                 }
                 var levelResult = [];
                 for (let itemIndex = 0; itemIndex < level.items.length; ++itemIndex) {
